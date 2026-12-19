@@ -7,4 +7,4 @@
 - 課文支援 `###` 標題、`-` 清單、表格、`>` 提示、`**粗體**`、`[[名詞]]`。
 - 新增單元：建立新檔，並加進 `index.html` 和 `sw.js` 的清單。課程編號由順序決定，新課請加在單元最後，以免學習進度對錯課。
 
-Cloudflare Pages：Framework 選 None，Build command 留空，Output directory 填 `/`。
+部署：GitHub Pages，從 `main` 分支根目錄發布，推送後自動更新。

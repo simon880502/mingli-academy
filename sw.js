@@ -1,7 +1,7 @@
 // 有網路時抓最新版，三秒沒回應或離線時用快取
 const C='mingli-v1',F=['./','index.html','style.css','data.js','app.js','manifest.json','icon-192.png','icon.svg','content/units.js','content/terms.js',...[1,2,3,4,5,6,7,8,9].map(i=>`content/u${i}.js`)];
 self.addEventListener('install',e=>{self.skipWaiting();e.waitUntil(caches.open(C).then(c=>c.addAll(F)))});
-self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==C).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
+self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith('mingli-')&&x!==C).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{const r=e.request,u=new URL(r.url);if(r.method!=='GET')return;
   const font=/fonts\.(googleapis|gstatic)\.com$/.test(u.hostname);if(!font&&u.origin!==location.origin)return;
   e.respondWith((async()=>{const c=await caches.open(C),old=await c.match(r,{ignoreSearch:!font});
