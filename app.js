@@ -80,7 +80,7 @@ function md(t){
   return t.trim().split(/\n/).reduce((a,l)=>{ // 先依行型分組
     const k=/^\|/.test(l)?'t':/^- /.test(l)?'u':/^\d+\. /.test(l)?'o':/^> /.test(l)?'q':/^### /.test(l)?'h':/^\{\{/.test(l)?'f':l.trim()?'p':'';
     const e=a[a.length-1];if(k&&e&&e.k===k&&!'hf'.includes(k))e.l.push(l);else a.push({k,l:[l]});return a},[]).map(({k,l})=>{
-    if(k==='t'){const r=l.filter(x=>!/^\|[-|]+$/.test(x)).map(x=>x.replace(/^\||\|$/g,'').replace(/\[\[(\S+?)\|/g,'[[$1\u0001').split('|').map(c=>inl(c.replace(/\u0001/g,'|').trim())));return table(r[0],r.slice(1))}
+    if(k==='t'){const r=l.filter(x=>!/^\|[-|]+$/.test(x)).map(x=>x.replace(/^\||\|$/g,'').replace(/\[\[([^\]|]+)\|/g,'[[$1\u0001').split('|').map(c=>inl(c.replace(/\u0001/g,'|').trim())));return table(r[0],r.slice(1))}
     if(k==='u')return`<ul>${l.map(x=>`<li>${inl(x.slice(2))}</li>`).join('')}</ul>`;
     if(k==='o')return`<ol>${l.map(x=>`<li>${inl(x.replace(/^\d+\. /,''))}</li>`).join('')}</ol>`;
     if(k==='q')return`<blockquote>${l.map(x=>inl(x.slice(2))).join('<br>')}</blockquote>`;
