@@ -58,3 +58,5 @@ details{border-bottom:1px solid var(--line)}summary{min-height:50px;padding:11px
 dialog{border:0;border-radius:10px;padding:22px;width:min(440px,calc(100vw - 36px));background:var(--bg);color:var(--ink)}dialog::backdrop{background:#2a0703a6}
 svg text{font-family:inherit}svg [data-a]{cursor:pointer}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+.stage{margin:34px 0 -8px;padding:10px 14px;background:var(--soft);border-radius:6px;font-size:20px}
