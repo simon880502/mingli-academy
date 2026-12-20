@@ -45,7 +45,7 @@ td:first-child{font-weight:700}td{min-width:2.4em}
 .qm{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));max-width:440px;margin:0 auto;border:2px solid var(--red);background:var(--bg)}
 .qm>*{border:1px solid var(--red);min-height:112px;padding:5px 2px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;font-size:16px;line-height:1.5}
 .qm button{background:none;cursor:pointer;border-radius:0;font-weight:700}.qm button[aria-pressed=true]{background:light-dark(#ffe588,#5f0e05)}.qm small{font-size:14px;font-weight:400;color:var(--dim)}.qm .mid{background:var(--soft)}
-.qm .good,table .good{color:var(--火)}.qm .bad,table .bad{color:var(--水)}.qm+.chips{gap:5px;justify-content:center}.qm+.chips button{padding:4px 9px}[data-f=keying] td:first-child{white-space:nowrap}.qsel{display:grid;grid-template-columns:1fr 1fr 1.4fr;gap:8px;margin-bottom:14px}.qsel select{padding:8px 6px}
+.qm .good,table .good{color:var(--火)}.qm .bad,table .bad{color:var(--水)}.qm+.chips{gap:5px;justify-content:center}.qm+.chips button{padding:4px 9px}[data-f=keying] td:first-child,[data-f=zeshi] td:first-child,.nw{white-space:nowrap}.qsel{display:grid;grid-template-columns:1fr 1fr 1.4fr;gap:8px;margin-bottom:14px}.qsel select{padding:8px 6px}
 /* 測驗 */
 .q{margin:26px 0}.q>p{font-weight:700;margin:0 0 8px}.q button{display:block;width:100%;text-align:left;min-height:48px;margin:8px 0;padding:8px 14px;border:1.5px solid var(--line);border-radius:6px;background:none;cursor:pointer}
 .q .good{border-color:var(--木);background:light-dark(#e2f5e6,#143a1f)}.q .bad{border-color:var(--火);background:light-dark(#fde5e0,#4a170e)}.q .why{font-size:16px;color:var(--dim);font-weight:400}
