@@ -60,3 +60,10 @@ svg text{font-family:inherit}svg [data-a]{cursor:pointer}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 
 .stage{margin:34px 0 -8px;padding:10px 14px;background:var(--soft);border-radius:6px;font-size:20px}
+.yb{display:inline-block;width:30px;height:7px;background:currentColor;vertical-align:middle;margin-right:2px}.yb.yin{background:linear-gradient(90deg,currentColor 40%,transparent 40% 60%,currentColor 60%)}
+.ym{display:inline-block;width:1em;font-style:normal;font-weight:700;color:var(--red);margin-right:4px}
+.ln{white-space:nowrap}.sy{display:inline-block;margin-left:4px;padding:0 4px;border-radius:4px;background:var(--red);color:var(--on);font-size:13px}
+.lyh{margin:0 0 4px;line-height:1.6}.lyb{max-width:260px;margin:8px auto}.lyr{display:flex;align-items:center;gap:12px;min-height:46px;border-bottom:1px solid var(--line)}
+.lyr>span:first-child{width:3em;color:var(--dim)}.lyr button{flex:1;min-height:44px;display:flex;align-items:center;gap:6px;background:none;border:0;color:inherit;cursor:pointer;font:inherit}.lye{color:var(--dim)}
+.lyd{display:flex;flex-wrap:wrap;justify-content:center}.lyd label{display:inline-flex;align-items:center;gap:6px;margin:0 10px 6px 0}.lyd input{min-height:44px;font:inherit;padding:2px 6px}
+.ly table{font-size:14px}.ly td,.ly th{padding:6px 3px;vertical-align:top}.ly td:nth-child(4),.ly td:first-child{white-space:nowrap}.ly small{font-size:12px}.ly .yb{width:22px;height:6px}.ly .sy{font-size:12px;padding:0 3px;margin-left:2px}
